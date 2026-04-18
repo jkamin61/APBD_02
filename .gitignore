@@ -1,0 +1,40 @@
+﻿# Build artifacts
+bin/
+obj/
+out/
+
+# .NET / tooling caches and generated files
+*.cache
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.dbmdl
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+# JetBrains Rider / IntelliJ
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
+
